@@ -1,6 +1,7 @@
 #! /usr/bin/env python3
 import argparse
 import re
+import subprocess
 import sys
 import unicodedata
 
@@ -10,7 +11,10 @@ debug = False
 
 def parse_args():
 	parser = argparse.ArgumentParser(prog='cards_duplicates_finder', description='Finds cards duplicates')
-	parser.add_argument('-f', '--file', help='File with cards')
+	parser.add_argument('-f', '--file', action='append', required=True,
+		help='Card file to search. Repeat to compare files in the same language.')
+	parser.add_argument('--changed', action='store_true',
+		help='Only report matches involving a line added or modified since HEAD.')
 	args = parser.parse_args()
 	return args
 
@@ -36,10 +40,11 @@ def remove_brackets_at_the_end(s: str):
 
 
 class Card:
-	def __init__(self, key: str, value: str, line: int):
+	def __init__(self, key: str, value: str, line: int, filename: str):
 		self.key = key
 		self.value = value
 		self.line = line
+		self.filename = filename
 		self.calc_keys_for_matching()
 
 	def get_normalized_key(self):
@@ -59,46 +64,54 @@ class Card:
 		return s
 
 
-def find_duplicates(filename: str):
-	print(f'Trying to find duplicates in file {filename}')
-	cards = dict()
-	with open(filename, 'r') as cards_file:
-		line_number = 0
-		for line in cards_file:
-			line_number += 1
-			line = line.strip()
-			if len(line) == 0:
-				continue  # empty line
+def changed_lines(filename: str):
+	result = subprocess.run(
+		['git', '--literal-pathspecs', 'diff', '--no-ext-diff', '--no-textconv',
+		 '--no-color', '--ignore-space-at-eol', '--unified=0', '--inter-hunk-context=0',
+		 'HEAD', '--', filename],
+		check=True, capture_output=True, encoding='utf-8',
+	)
+	lines = set()
+	for match in re.finditer(r'^@@ -\d+(?:,\d+)? \+(\d+)(?:,(\d+))? @@', result.stdout, re.MULTILINE):
+		start = int(match[1])
+		count = int(match[2] or '1')
+		lines.update(range(start, start + count))
+	return lines
 
-			splitted = line.split('\t')
-			if len(splitted) != 2:
-				print(f'Line {line_number}: more that one tab in line')
-				continue
 
-			card = Card(splitted[0], splitted[1], line_number)
-			for k in card.keys:
-				existing_cards = cards.get(k)
-				if existing_cards:
-					found = False
-					for c in existing_cards:
-						if c.line == card.line:
-							found = True
-							break
-					if not found:
-						cards[k].append(card)
-				else:
-					cards[k] = [card]
+def find_duplicates(filenames: list, only_changed: bool):
+	changed = {filename: changed_lines(filename) for filename in filenames} if only_changed else {}
+	cards_by_key = {}
+	show_filename = len(filenames) > 1
+	for filename in filenames:
+		print(f'Trying to find duplicates in file {filename}')
+		with open(filename, encoding='utf-8') as cards_file:
+			for line_number, line in enumerate(cards_file, start=1):
+				if not line.strip():
+					continue
+				fields = line.rstrip('\r\n').split('\t')
+				if len(fields) != 2:
+					if not only_changed or line_number in changed[filename]:
+						print(f'{filename}:{line_number}: expected exactly one tab')
+					continue
+				card = Card(fields[0], fields[1], line_number, filename)
+				for key in dict.fromkeys(card.keys):
+					cards_by_key.setdefault(key, []).append(card)
 
-	for k, matched_cards in cards.items():
-		if len(matched_cards) > 1:
-			print('\nThe following cards can match:')
-			for c in matched_cards:
-				print(c)
+	for matched_cards in cards_by_key.values():
+		if len(matched_cards) < 2:
+			continue
+		if only_changed and not any(card.line in changed[card.filename] for card in matched_cards):
+			continue
+		print('\nThe following cards can match:')
+		for card in matched_cards:
+			prefix = f'{card.filename}:' if show_filename else ''
+			print(f'{prefix}{card}')
 
 
 def main():
 	args = parse_args()
-	find_duplicates(args.file)
+	find_duplicates(list(dict.fromkeys(args.file)), args.changed)
 
 
 if __name__ == '__main__':
