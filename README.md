@@ -25,3 +25,10 @@ Add one card per line to the appropriate file. Type the English or Hebrew word o
 apple	яблоко
 שלום	привет
 ```
+
+## Add cards with Cards Maker
+
+1. Open this repository in Codex Desktop. Add each new English or Hebrew word or phrase on its own line in the appropriate [card file](#card-files). If you know the Russian translation, put it after a single tab. You can also enter just the word or phrase and let the skill translate it. Save your edits and leave them uncommitted.
+2. In the Codex message box, type `@` and select `cards-maker`. Ask it to review your new cards. If the skill picker does not appear, send `Use the cards-maker skill to review my new cards.`
+3. Review the proposed cards, the list of corrections, and the duplicate findings. The skill checks only new or edited cards against the existing vocabulary and applies the [Hebrew card rules](.agents/skills/cards-maker/references/hebrew.md) where relevant. Make any final edits directly in the card files.
+4. Choose **Approve and publish**, or confirm in chat if the button is unavailable. The skill commits the current card files with your final edits and pushes the commit to the configured upstream branch.
