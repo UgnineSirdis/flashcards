@@ -1,18 +1,18 @@
 burrow	нора
 put my life at stake/at risk	поставить жизнь на карту/рисковать жизнью
 neighbouring	соседний
-walk on foot/go on foot	идти ногами
+walk on foot/go on foot	идти пешком
 I stuck to my decision	я остался при своём мнении/не изменил решение
-in the 7-th grade	в 7-м классе
-in the 3-rd year	в 3-м классе
-such a low possibility	с такой низкой вероятностью
-the possibility is so low	вероятность этого такая низкая
-there was so low a possibility	шанс был такой низкий
+in the 7th grade	в 7-м классе
+in the 3rd year	на 3-м году обучения
+such a low probability	такая низкая вероятность
+the possibility is so low	вероятность этого так мала
+there was so low a possibility	вероятность была так мала
 advisory	рекомендация
 a pack of wolves	стая волков
 a herd of deer/sheep	стадо оленей/овец
 parliament of owls	стая сов
-a flock of sheep/goats/birds	стадо овец/коз/птиц
+a flock of sheep/goats/birds	стадо овец или коз, стая птиц
 to be out of the loop	быть не в курсе/не владеть информацией
 to feel weighted down	чувствовать себя придавленным/перегруженным, испытывать тяжесть из-за забот, дел
 I'm torn about whether ...	я колеблюсь, сделать что-то или нет
@@ -22,8 +22,8 @@ to lean towards	склоняться к
 advice	совет
 advise	советовать
 game changer	что-то, что кардинально меняет ситуацию
-to make informed decision	принимать информированное решение
-one-horse-race	соревнование, в котором победитель очевиден
+to make an informed decision	принимать обоснованное решение
+one-horse race	соревнование, в котором победитель очевиден
 discontented	недовольный
 howl	выть
 sweep	подметать, убирать
@@ -34,20 +34,20 @@ sophistry	софистика
 cast your vote	отдать голос
 set off	отправляться
 foul	омерзительный
-semblance	подобие (но не то, что хочется)
+semblance	видимость, подобие
 insanity	невменяемость
 assembly	собрание, ассамблея
-fowls	птицы
+fowls	домашние птицы, пернатая дичь
 sea change	коренная перемена
 miss the boat	упустить возможность
-true-blue	полностью лояльный человеку или вере
-red in tooth and claw	обозн. беспощадность, жесткую борьбу
+true-blue	безоговорочно преданный (человеку или убеждениям)
+red in tooth and claw	беспощадный, ожесточённый (о борьбе)
 county	графство
 fodder	корм для скота, люди или вещи, полезные для определённой цели
 Machiavellian	макиавелистский, расчётливый, манипулятивный
 to float a company	вывести компанию на биржу
 spin	выгодная подача событий, искусное управление их трактовкой
-armed	вооружившись
+armed	вооружённый
 confidence	доверие, уверенность
 reference	отсылка
 daunting	пугающий
@@ -59,7 +59,7 @@ extinct [ɪkˈstɪŋkt]	вымерший
 census	перепись (населения)
 sparrow	воробей
 catastrophe [kəˈtæs.trə.fi]	катастрофа
-useless [ˈjuːs.ləs]	безполезный
+useless [ˈjuːs.ləs]	бесполезный
 use [juːz]	использовать
 intertwined	переплетённый
 unwittingly	невольно
@@ -76,9 +76,9 @@ migratory	миграционный, перелётный
 predatory	хищнический
 poach	браконьерствовать
 reproductive	репродуктивный, воспроизводительный
-migraine [miː.ɡreɪn]	мигрень
+migraine [ˈmiː.ɡreɪn]	мигрень
 to breed/bred/bred	разводить
-the idea came to my mind	идея пришла ко мне в голову
+the idea came to my mind	идея пришла мне в голову
 technology	технология в целом
 technologies	конкретные технологии
 to adopt	принять, усыновить, усвоить
@@ -90,9 +90,9 @@ bird of prey	хищная птица
 hump	бугор, горб
 hump day	среда
 plumb	измерять глубину
-plumb something into something	устанавливать
+plumb something into something	подключать что-либо к водопроводным трубам
 nod	кивнуть головой
-lose track	терять счёт, быть не в курсе
+lose track	терять счёт, переставать следить (за чем-либо)
 curl up	сворачиваться калачиком
 ruminate	долго размышлять
 improper	неподходящий
@@ -103,7 +103,7 @@ ponder	обдумывать, размышлять
 go over	перебирать, повторять
 think over	обдумать
 I feel you	я тебя понимаю
-I can relate, It's relatable	я могу это понять
+I can relate / It's relatable	мне это знакомо / в этом легко узнать себя
 What's your opinion on this? What's your take on this?	Какое твоё мнение об этом?
 awkward	неуклюжий, неудобный, неловкий
 blurt out	выпалить, сказать, не подумав
@@ -113,43 +113,43 @@ put a sock in it	заткнуться
 toe-curling	то, что делает тебя смущённым, заставляет чувствовать стыд
 nerves got the better of me	нервы взяли верх
 my nerves failed me	нервы взяли верх
-I lost my nerves	я потерял самообладание
+I lost my nerve	мне не хватило смелости
 I wish the ground could swallow me up	хочу сквозь землю провалиться
 to laugh something off	отшутиться
 to misread the room	неправильно оценить обстановку
 blend	смешение, сочетание
 anticipate	предвидеть, предчувствовать
 far-fetched	надуманный
-workation	work + vacation
+workation	поездка, совмещающая удалённую работу и отдых (work + vacation)
 make sense of	осмыслить
 like a cat on a hot tin roof	сидеть как на иголках
 Fly your freak flag	быть собой, открыто выражать свою индивидуальность, странности, уникальные вкусы и чудачества, не боясь осуждения
 out of pocket	из собственного кармана
-in the public eye	публично
+in the public eye	на виду у общественности
 rumbling	грохот
 porter	носильщик (багажа)
 fewer	меньшее число (исчислимое)
 less	меньшее количество (неисчислимое)
-pass exam with flying colours	отлично сдать экзамены
+pass an exam with flying colours	отлично сдать экзамен
 dusk	сумерки
 prompt	запрашивать, побуждать
-elk	лось
+elk	лось (брит.)
 tangible	ощутимый, зримый
 perceived value	ощущаемая ценность
 convey status	передавать, подчёркивать статус
 distinctive value	отличительная ценность
 omnipresent	вездесущий
 look down on someone	смотреть свысока
-feel dog tired	устал как собака
-sleepyhead	сонный
+feel dog tired	устать как собака, чувствовать себя вымотанным
+sleepyhead	соня
 as for	что касается
 home assignment	домашнее задание
 me neither	я тоже [нет]
-uncanny valley effect	эффект зловещей долины: когда машины ведут себя как люди, но не совсем
+uncanny valley effect	эффект зловещей долины: тревога или отторжение, которые может вызывать почти неотличимый от человека робот или персонаж
 lips	губы
 cubs	детёныши (волка, медведя, льва)
 collectible	коллекционный
-take something with a grain/pinch of salt	понимать, что что-то скорее всего неправда или неверно
+take something with a grain/pinch of salt	относиться к чему-либо с долей скепсиса, не принимать на веру
 uncertainty	неопределённость
 glimpse	случайно/на миг увидеть
 steering wheel	руль
@@ -157,7 +157,7 @@ gratification	удовольствие, удовлетворение
 overlook	проглядеть
 dormant	спящий, бездействующий
 momentum	импульс, инерция
-sneaky	подлый, трусливый
+sneaky	хитрый, скрытный, подлый
 entrepreneur	предприниматель
 epiphany	откровение, прозрение
 stem from	проистекать из
@@ -168,45 +168,45 @@ for the sake of	на благо
 cuneiform	клинопись
 messy	неряшливый
 pot	кастрюля
-drag your feet	волочить ноги, еле-еле
-kick the can down the road	избегать или задерживать решение проблемы
+drag your feet	намеренно медлить, тянуть время, волочить ноги (букв.)
+kick the can down the road	откладывать решение проблемы на потом
 stall for time	тянуть время
 dilly-dally	впустую тратить время, быть медленным, не принимать решение
-cutting it close	делать что-то в последний момент
-last minute rush	спешка в последнюю минуту
+cutting it close	оставлять себе слишком мало времени, едва укладываться в срок
+last-minute rush	спешка в последнюю минуту
 my back was against the wall	меня прижали к стенке
 hastily	поспешно
 stall	стойло, прилавок
-do the door	выставить за дверь, выгнать
-relevant	актуально
+show someone the door	выставить за дверь, выгнать
+relevant	актуальный, относящийся к делу
 thrive	процветать, преуспевать
 going at full steam	идти полным ходом вперёд
-looming	неясный
+looming	надвигающийся, нависающий
 oftentimes	часто
 show up	появиться
 dump	небрежно сбрасывать
 leave behind	оставить позади
 appearance	внешность
-it doesn't matter	пофиг
-career opportunity/prospects	карьерные перспективы
-put something on back burner	отложить что-то на потом
+it doesn't matter	это неважно, не имеет значения
+career opportunity / career prospects	карьерная возможность / карьерные перспективы
+put something on the back burner	отложить что-то на потом
 resign [rɪˈzaɪn]	подать в отставку
-grassroots	низовые, рядовые люди
+grassroots	рядовые участники движения, низовой (прил.)
 contamination	загрязнение
 violate the rights	нарушать права
 trample the rights	попирать права
-to the same extent/same degree/same way/as much as	в той же степени
-on the one hand/one the other hand	с одной стороны/с другой стороны
-draw people away	отвратить от себя людей
-draw people towards	привлекать людей
+to the same extent / to the same degree / in the same way / as much as	в той же мере / в той же степени / таким же образом / столько же, сколько
+on the one hand/on the other hand	с одной стороны/с другой стороны
+draw people away	уводить, отвлекать людей
+draw people towards something	привлекать людей к чему-либо
 discredit	дискредитировать
 fundraiser	человек, собирающий средства на что-то
 ignite	зажечь, воспламенить
-tissue	носовой платок
+tissue	бумажный носовой платок
 remark	замечание
 discrepancy	несоответствие
 refrain	воздержаться
-hardly	едва, почти нет
+hardly	едва, почти не
 bearable	сносный, терпимый
 jump to conclusions too fast	делать поспешные выводы
 neglect	пренебрегать
@@ -229,7 +229,7 @@ go viral	набрать большую популярность, стать хи
 lure	завлекать, соблазнять, привлекать
 seduce	растлить, соблазнить
 disregard	невнимание, равнодушие, пренебрежение
-get stuck in a rut	застрять в колее
+get stuck in a rut	погрязнуть в рутине
 plan ahead	составлять планы на будущее
 rut	колея
 consequence	последствие
@@ -242,49 +242,49 @@ laughter	смех
 wage	заработная плата
 pigeon	голубь
 scare	испугать
-take-over	переворот, захват, поглощение
+take-over	захват власти, поглощение компании
 fired up	воодушевлённый
 bonfire	костёр
 sure-fire	стопудовый
 smth is fire	огонь! круто!
 blast it all!	пропади оно всё пропадом! гори оно всё синим пламенем!
 burn a hole in one’s pocket	деньги карман жгут (неспособность удержаться от покупок)
-fan the flame	раздуть пламя
-set the world on fire	стать популярным; достать луну с неба; сделать что-нибудь из ряда вон выходящее; перевернуть весь мир
-don't set the world on fire	звёзд с неба не хватает
+fan the flames	раздувать пламя, подливать масла в огонь
+set the world on fire	добиться выдающегося успеха, сделать что-нибудь из ряда вон выходящее
+not set the world on fire	звёзд с неба не хватать
 fever	высокая температура
 to be fevered	быть чрезмерно возбуждённым
 get back on track	вернуться в нужное русло
 casserole	жаркое
 the pink of perfection	верх совершенства
-firebug	жук пожарник
-water under the bridge	дела давно минувших дней
+firebug	клоп-солдатик (красноклоп бескрылый) - жук пожарник
+water under the bridge	дело прошлое, о котором уже незачем переживать
 knock to the ground	сбить с ног
-salt of the earth	соль земли, лучше граждане
+salt of the earth	соль земли, честные и надёжные люди
 earth-shattering	сногсшибательный
 dull	скучный
-vulgar	обыкновенный, обычный
+vulgar	вульгарный, грубый, простонародный
 mundane	будничный
-burn the bridges/boats	сжечь все мосты
+burn your bridges/boats	сжечь все мосты
 where there's smoke, there's fire	нет дыма без огня
 fire in someone's eyes	огонь в глазах
 fire in someone's belly	азарт, порох в пороховницах
 on fire	в ударе
 play with fire	играть с огнём
-put out fires	тушать пожар
+put out fires	тушить пожары
 burn the midnight oil	усердно трудиться, засиживаться за работой до глубокой ночи
 fingers of fire	языки пламени
 get/have your fingers burned/burn your fingers	«обжечься», пострадать или поплатиться за опрометчивый поступок
 spread like wildfire	очень быстро распространяться, распространяться со скоростью лесного пожара
-like a fish out of water	как рыба без воды
+like a fish out of water	не в своей тарелке, как рыба без воды
 like water off a duck's back	как с гуся вода
-up in the air	подвешенное состояние
-down-to-earth	будничный, не витающий в облаках
+up in the air	в подвешенном состоянии, ещё не решено
+down-to-earth	практичный, здравомыслящий, не витающий в облаках
 disappear into thin air	испариться
-hair on fire	с горящей жопой
-every man to his taste	на вкус на цвет товарищей нет
+with your hair on fire	в панике, в бешеной спешке
+every man to his taste	на вкус и цвет товарищей нет
 thrice	трижды
-reluctant	делающий с неохотой, вынужденный
+reluctant	делающий что-либо с неохотой, не желающий
 precious	дорогой, драгоценный, изысканный
 time-proved/time-proven	проверенный временем
 terrific	великолепный, необыкновенный
@@ -292,28 +292,28 @@ fatigue	усталость
 tackle	снаряжение, оснащение
 drain	вытекание, истечение, дренаж
 reckon	считать, думать, рассчитывать
-poke your finger in the nose	ковырять пальцем в носу
+poke your finger up your nose	сунуть палец в нос
 poke the nose	ковырять в носу
 strain	натяжение, напряжение, нагрузка
 exacerbate	ухудшать, обострять
 aggravate	ухудшать, усиливать
 hit the ground running	с места в карьер
 at the end of your rope	дойти до ручки
-in the hot seat	когда ты ответственен за важные и сложные вещи, на горячем месте
+in the hot seat	в положении, когда приходится принимать трудные решения или отвечать на неудобные вопросы
 burned-out	выгоревший
-running on empty	ехать на пустом баке
+running on empty	работать из последних сил, ехать на пустом баке (букв.)
 hit the wall	доходить до предела своих возможностей
-spread too thin	браться за несколько дел одновременно
+spread too thin	распыляться, браться за слишком много дел одновременно
 pinch	щипок, щипотка
-jumping through hoops	прыгать через обруч, из кожи вон лезть
+jumping through hoops	преодолевать множество формальностей или препятствий, чтобы добиться своего
 inherently	по своему существу, по природе
 to present	презентовать
 to be present	присутствовать
 attend	посещать, присутствовать
 partake in	принимать участие
-too short of a notice	слишком позднее оповещение
+too short of a notice / too little notice	слишком позднее предупреждение
 scrutiny	контроль, внимательное изучение
-feel the pinch	почувствовать себя ущемлённым, испытывать денежные затруднения
+feel the pinch	испытывать денежные затруднения
 benevolent	доброжелательный
 gulp	глотать большими глотками (гл.), глоток (сущ.)
 isle	остров
