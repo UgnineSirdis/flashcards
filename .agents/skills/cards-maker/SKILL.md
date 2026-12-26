@@ -26,12 +26,14 @@ Work from the repository root. The card files are `cards/english_cards.txt`, `ca
 
 ## Review and publish
 
-1. Present the review in the conversation, then call `functions.request_user_input_async` when available. Use a single question with these choices.
+1. Post the completed review in commentary, then call `functions.request_user_input_async` to show a single question with these choices.
 
    - Question: **Publish the current card changes?** This will commit and push the card files, including any edits you made during review.
    - Choices: **Publish**, **Keep editing**.
 
-   Wait for the submitted choice. A submitted **Publish** authorizes the commit and push without a second confirmation. **Keep editing** leaves the review open. Apply any further changes the user requests and present the updated review before showing the choices again. If the interactive question tool is unavailable, wait for explicit approval in chat.
+   A tool response of `accepted: true` acknowledges the request. Wait for the user's submitted choice to arrive as a separate message. While the choice is pending, keep the turn open and wait with `clock.sleep` in intervals of up to 60 seconds. When an interval expires, wait again. Answer any questions about the review in commentary and resume waiting. Send a final response only after the user submits a choice or explicitly cancels the review.
+
+   A submitted **Publish** authorizes the commit and push. Continue directly to step 2. **Keep editing** leaves the review open. Apply any further changes the user requests and present the updated review before showing the choices again. If the interactive tool is unavailable or fails to open the prompt, leave the card files saved locally and tell the user publication is pending an interactive confirmation.
 2. After approval, read the live diff and use the working-tree versions as the final content. Preserve all manual edits. Check the format without modifying any content. If a manually edited row fails the format check, report the file and line and pause. If there is nothing to commit, report that and stop.
 3. Identify the current branch and its configured upstream remote and branch. Fetch the upstream and check that it points to the current `HEAD` before making the card commit, so the push publishes only this commit and can fast-forward. If the branch has no upstream or the two tips differ, report the specific issue and preserve the local work.
 4. Commit the changed card paths with `git commit --only -m "Update Anki vocabulary cards" -- <changed card paths>`. This uses the current working copies for those paths and preserves unrelated staged changes. Push the new commit to the configured upstream branch with an explicit refspec (`git push <remote> <new commit SHA>:<upstream full branch ref>`). Report the commit and push result. If the commit succeeds and the push fails, preserve the commit and report the failure. Retry a recoverable push failure using the same commit, without creating a second commit or forcing the push.
